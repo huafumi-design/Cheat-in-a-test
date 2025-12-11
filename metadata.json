@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 考试作弊模拟器 (Exam Cheat Simulator)",
+  "description": "一个沉浸式的第一人称考试作弊模拟游戏。利用摄像头捕捉头部姿态和手势，体验紧张刺激的考场博弈。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
